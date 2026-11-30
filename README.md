@@ -243,7 +243,7 @@ Run the full matrix:
 
 ```bash
 git clone https://github.com/The-AGI-Studio/AUTEUR-Framework.git
-cd auteur-frameworks
+cd AUTEUR-Framework
 npm ci
 npm run check
 ```
@@ -364,7 +364,7 @@ Runtime dependencies are audited separately in CI.
 
 ## How this was built
 
-AUTEUR Framework is built by The AGI Studio, a one-person software company in Toronto. The code is written by AI coding agents (Claude Code and OpenAI Codex) working from written specifications. Our practice is that a separate agent session, not the one that wrote a change, reviews it before it is merged. Shrish Manglik sets the direction and is accountable for what ships.
+AUTEUR Frameworks is built by The AGI Studio, a one-person software company in Toronto. Most of the code is written by AI coding agents (Claude Code and OpenAI Codex) working from written instructions and specifications. Shrish Manglik sets the direction and is accountable for what ships.
 
 This is a statement about method, not about quality. The tests in this repository are the record of what works.
 

@@ -13,7 +13,7 @@ Contributions are welcome through issues and pull requests. The project accepts 
 
 ```bash
 git clone https://github.com/The-AGI-Studio/AUTEUR-Framework.git
-cd auteur-frameworks
+cd AUTEUR-Framework
 npm ci
 npm run check
 ```
