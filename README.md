@@ -1,6 +1,6 @@
 # AUTEUR Frameworks
 
-[![CI](https://github.com/shrishmanglik/auteur-frameworks/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/shrishmanglik/auteur-frameworks/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush)
+[![CI](https://github.com/The-AGI-Studio/AUTEUR-Framework/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/The-AGI-Studio/AUTEUR-Framework/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush)
 [![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Node 22.12+](https://img.shields.io/badge/node-%3E%3D22.12-339933.svg)](package.json)
 [![Frameworks: 11](https://img.shields.io/badge/frameworks-11-F59E0B.svg)](#frameworks)
@@ -32,7 +32,7 @@ Requirements: the `v0.11.0` install below needs Node.js 20 or newer. The `main` 
 
 ```bash
 # Install directly from the public GitHub repository, pinned to a released tag.
-npm install github:shrishmanglik/auteur-frameworks#v0.11.0
+npm install github:The-AGI-Studio/AUTEUR-Framework#v0.11.0
 
 # See every command.
 npx auteur-frameworks help
@@ -49,7 +49,7 @@ The output includes the creative brief, story, scene plan, character and world b
 >
 > **Pin a tag.** `#v0.11.0` is immutable and reproducible. `#main` tracks unreleased work and
 > can change under you — use it only when you specifically want the development tip.
-> Published tags are listed under [releases](https://github.com/shrishmanglik/auteur-frameworks/tags).
+> Published tags are listed under [releases](https://github.com/The-AGI-Studio/AUTEUR-Framework/tags).
 
 ## Calling AUTEUR from agents (MCP)
 
@@ -242,7 +242,7 @@ The framework ID is executable structure, not a display tag. See [Framework-Nati
 Run the full matrix:
 
 ```bash
-git clone https://github.com/shrishmanglik/auteur-frameworks.git
+git clone https://github.com/The-AGI-Studio/AUTEUR-Framework.git
 cd auteur-frameworks
 npm ci
 npm run check
@@ -362,11 +362,17 @@ Runtime dependencies are audited separately in CI.
 - [Support](SUPPORT.md)
 - [Roadmap](ROADMAP.md)
 
+## How this was built
+
+AUTEUR Framework is built by The AGI Studio, a one-person software company in Toronto. The code is written by AI coding agents (Claude Code and OpenAI Codex) working from written specifications. Our practice is that a separate agent session, not the one that wrote a change, reviews it before it is merged. Shrish Manglik sets the direction and is accountable for what ships.
+
+This is a statement about method, not about quality. The tests in this repository are the record of what works.
+
 ## Contributing
 
 Framework proposals are welcome. A contribution must identify a production problem, declare its evidence class and scope, include a falsification condition, add synthetic fixtures, and pass the publication boundary.
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md) or open a [framework proposal](https://github.com/shrishmanglik/auteur-frameworks/issues/new?template=framework-proposal.yml).
+Start with [CONTRIBUTING.md](CONTRIBUTING.md) or open a [framework proposal](https://github.com/The-AGI-Studio/AUTEUR-Framework/issues/new?template=framework-proposal.yml).
 
 ## Status
 

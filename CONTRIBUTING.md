@@ -12,7 +12,7 @@ Contributions are welcome through issues and pull requests. The project accepts 
 ## Local setup
 
 ```bash
-git clone https://github.com/shrishmanglik/auteur-frameworks.git
+git clone https://github.com/The-AGI-Studio/AUTEUR-Framework.git
 cd auteur-frameworks
 npm ci
 npm run check
