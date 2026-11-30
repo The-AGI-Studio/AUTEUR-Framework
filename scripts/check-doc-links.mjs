@@ -79,7 +79,7 @@ for (const relative of pinFiles) {
   const full = path.join(root, relative);
   if (!fs.existsSync(full)) continue;
   const text = fs.readFileSync(full, "utf8");
-  for (const match of text.matchAll(/auteur-frameworks#v([0-9][0-9A-Za-z.\-]*)/g)) {
+  for (const match of text.matchAll(/AUTEUR-Framework#v([0-9][0-9A-Za-z.\-]*)/g)) {
     pinsChecked += 1;
     if (match[1] !== pkgVersion) {
       errors.push(

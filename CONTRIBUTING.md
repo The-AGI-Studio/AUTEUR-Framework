@@ -12,8 +12,8 @@ Contributions are welcome through issues and pull requests. The project accepts 
 ## Local setup
 
 ```bash
-git clone https://github.com/shrishmanglik/auteur-frameworks.git
-cd auteur-frameworks
+git clone https://github.com/The-AGI-Studio/AUTEUR-Framework.git
+cd AUTEUR-Framework
 npm ci
 npm run check
 ```

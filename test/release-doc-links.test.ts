@@ -17,7 +17,7 @@ function fixture(git = true) {
   fs.writeFileSync(path.join(root, "src", "frameworks.ts"), '    id: "synthetic",\n');
   fs.writeFileSync(path.join(root, "README.md"), [
     "![Frameworks: 1](https://img.shields.io/badge/frameworks-1-blue)",
-    "npm install github:shrishmanglik/auteur-frameworks#v0.11.0",
+    "npm install github:The-AGI-Studio/AUTEUR-Framework#v0.11.0",
     "## Frameworks", "| Framework |", "| --- |", "| Synthetic |", "",
   ].join("\n"));
   if (git) {

@@ -75,10 +75,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shrishmanglik/auteur-frameworks.git"
+    "url": "git+https://github.com/The-AGI-Studio/AUTEUR-Framework.git"
   },
   "bugs": {
-    "url": "https://github.com/shrishmanglik/auteur-frameworks/issues"
+    "url": "https://github.com/The-AGI-Studio/AUTEUR-Framework/issues"
   },
-  "homepage": "https://github.com/shrishmanglik/auteur-frameworks#readme"
+  "homepage": "https://github.com/The-AGI-Studio/AUTEUR-Framework#readme"
 }
